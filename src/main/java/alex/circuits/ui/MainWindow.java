@@ -4,6 +4,7 @@ import alex.circuits.io.FileHandler;
 import alex.circuits.model.CircuitModel;
 
 import javax.swing.*;
+import java.awt.*;
 
 public class MainWindow extends JFrame {
     private final int WINDOW_WIDTH = 1200;
@@ -14,6 +15,7 @@ public class MainWindow extends JFrame {
         setTitle("CircuitSolver V1.0");
         setLocationRelativeTo(null);
         setSize(WINDOW_WIDTH, WINDOW_HEIGHT);
+        setLayout(new FlowLayout(FlowLayout.LEFT));
     }
 
     public void createView(){
